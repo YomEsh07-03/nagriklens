@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="620" viewBox="0 0 1440 620" role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">NagrikLens — 3-Screen UI Wireframe</title>
+  <desc id="wf-desc">Stage 1 vector wireframe showing Screen 1 Zero-Login Landing and Upload, Screen 2 Verified Audit and Marathi Audio, and Screen 3 Action and Grounded Q&amp;A.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: Inter, 'Segoe UI', 'Noto Sans Devanagari', 'Noto Sans Tamil', Roboto, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+    </style>
+
+    <filter id="cardShadow" x="-4%" y="-3%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" opacity="0.55"/>
+    </pattern>
+
+    <clipPath id="panel1HeaderClip">
+      <rect x="28" y="54" width="428" height="36" rx="16"/>
+    </clipPath>
+    <clipPath id="panel2HeaderClip">
+      <rect x="506" y="54" width="428" height="36" rx="16"/>
+    </clipPath>
+    <clipPath id="panel3HeaderClip">
+      <rect x="984" y="54" width="428" height="36" rx="16"/>
+    </clipPath>
+
+    <marker id="flowArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- ==================== WARM LIGHT CANVAS ==================== -->
+  <rect x="0" y="0" width="1440" height="620" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="1440" height="620" fill="url(#dotGrid)"/>
+
+  <!-- ==================== TOP SPEC HEADER ==================== -->
+  <circle cx="36" cy="27" r="5" fill="#059669"/>
+  <text x="48" y="31" class="sans" font-size="13" font-weight="800" fill="#0F172A" letter-spacing="0.4">NAGRIKLENS — MOBILE-FIRST CIVIC AUDITOR &amp; ACTION COPILOT</text>
+
+  <rect x="1086" y="14" width="326" height="26" rx="13" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="1249" y="31" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#059669">STAGE 1 DESIGN SPEC • ZERO-CODE RULE-2 COMPLIANT</text>
+
+  <!-- ====================================================================== -->
+  <!-- PANEL 1 — SCREEN 1: ZERO-LOGIN LANDING & UPLOAD (x=28..456, y=54..576) -->
+  <!-- ====================================================================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="28" y="54" width="428" height="522" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Panel 1 Top Bar -->
+  <path d="M 44 54 H 440 A 16 16 0 0 1 456 70 V 90 H 28 V 70 A 16 16 0 0 1 44 54 Z" fill="#0F172A"/>
+  <rect x="42" y="63" width="70" height="18" rx="9" fill="#059669"/>
+  <text x="77" y="75.5" text-anchor="middle" class="sans" font-size="9.5" font-weight="800" fill="#FFFFFF">SCREEN 1</text>
+  <text x="122" y="76.5" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Zero-Login Landing &amp; Upload</text>
+
+  <!-- App Brand Header -->
+  <rect x="44" y="102" width="30" height="30" rx="8" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+  <circle cx="57.5" cy="115.5" r="6.5" fill="none" stroke="#059669" stroke-width="2"/>
+  <line x1="62.5" y1="120.5" x2="67" y2="125" stroke="#059669" stroke-width="2" stroke-linecap="round"/>
+
+  <text x="82" y="115" class="sans" font-size="14" font-weight="800" fill="#0F172A">NagrikLens</text>
+  <text x="82" y="129" class="sans" font-size="10" font-weight="500" fill="#64748B">Read clearly. Spot traps. Act fairly.</text>
+
+  <rect x="336" y="106" width="104" height="22" rx="11" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="388" y="120.5" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#334155">Stateless • No PII</text>
+
+  <!-- 4 Language Pills -->
+  <rect x="44" y="144" width="93" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="90.5" y="160.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#334155">English</text>
+
+  <rect x="145" y="144" width="93" height="26" rx="13" fill="#059669" stroke="#059669" stroke-width="1.2"/>
+  <text x="191.5" y="160.5" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">मराठी ✓</text>
+
+  <rect x="246" y="144" width="93" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="292.5" y="160.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#334155">हिन्दी</text>
+
+  <rect x="347" y="144" width="93" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="393.5" y="160.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#334155">தமிழ்</text>
+
+  <line x1="44" y1="180" x2="440" y2="180" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Drag-and-Drop Photo / PDF Upload Box -->
+  <rect x="44" y="190" width="396" height="150" rx="12" fill="#F8FAFC" stroke="#059669" stroke-width="1.75" stroke-dasharray="6 4"/>
+  <circle cx="242" cy="221" r="17" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2"/>
+  <path d="M 242 228 V 214 M 236.5 219.5 L 242 214 L 247.5 219.5" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="235" y1="230" x2="249" y2="230" stroke="#059669" stroke-width="1.8" stroke-linecap="round"/>
+
+  <text x="242" y="256" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#0F172A">Drag &amp; Drop Photo or PDF Here</text>
+  <text x="242" y="274" text-anchor="middle" class="sans" font-size="10.2" font-weight="500" fill="#64748B">Hospital Bill, MSEDCL Notice, Welfare Slip, or Lease (Max 10 MB)</text>
+
+  <rect x="86" y="290" width="150" height="32" rx="8" fill="#059669"/>
+  <text x="161" y="310" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">Snap / Choose File</text>
+
+  <rect x="248" y="290" width="150" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="323" y="310" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#334155">Metro Low-Data Mode</text>
+
+  <!-- 3 Clickable Pune Demo Sample Cards -->
+  <text x="44" y="360" class="sans" font-size="10" font-weight="800" fill="#475569" letter-spacing="0.5">OR CLICK A CURATED PUNE DEMO SAMPLE</text>
+
+  <!-- Sample Card 1: Pune Hospital Bill -->
+  <rect x="44" y="370" width="396" height="56" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <rect x="56" y="383" width="30" height="30" rx="8" fill="#FEE2E2"/>
+  <path d="M 71 391 V 405 M 64 398 H 78" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="96" y="394" class="sans" font-size="12" font-weight="800" fill="#0F172A">Pune Hospital Bill</text>
+  <text x="96" y="412" class="sans" font-size="10" font-weight="500" fill="#475569">₹4,500 math error + duplicate consumable</text>
+  <rect x="362" y="386" width="66" height="24" rx="12" fill="#DC2626"/>
+  <text x="395" y="401.5" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#FFFFFF">Audit →</text>
+
+  <!-- Sample Card 2: MSEDCL Notice -->
+  <rect x="44" y="434" width="396" height="56" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+  <rect x="56" y="447" width="30" height="30" rx="8" fill="#FEF3C7"/>
+  <path d="M 73 453 L 66 463 H 72 L 69 471 L 77 460 H 71 Z" fill="#D97706"/>
+  <text x="96" y="458" class="sans" font-size="12" font-weight="800" fill="#0F172A">MSEDCL Notice</text>
+  <text x="96" y="476" class="sans" font-size="10" font-weight="500" fill="#475569">Sec. 56 cutoff • 5-day urgent deadline</text>
+  <rect x="362" y="450" width="66" height="24" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="1.2"/>
+  <text x="395" y="465.5" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#D97706">Open →</text>
+
+  <!-- Sample Card 3: Pune Rental Lease -->
+  <rect x="44" y="498" width="396" height="56" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="56" y="511" width="30" height="30" rx="8" fill="#E2E8F0"/>
+  <path d="M 63 526 L 71 518 L 79 526 V 534 H 63 Z" fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="96" y="522" class="sans" font-size="12" font-weight="800" fill="#0F172A">Pune Rental Lease</text>
+  <text x="96" y="540" class="sans" font-size="10" font-weight="500" fill="#475569">Leave &amp; License • 6-mo deposit trap</text>
+  <rect x="362" y="514" width="66" height="24" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="395" y="529.5" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#334155">Open →</text>
+
+  <!-- ==================== FLOW CONNECTOR 1 -> 2 ==================== -->
+  <rect x="459" y="284" width="44" height="18" rx="9" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="481" y="296.5" text-anchor="middle" class="sans" font-size="9" font-weight="800" fill="#059669">Audit</text>
+  <line x1="460" y1="315" x2="499" y2="315" stroke="#059669" stroke-width="2.5" stroke-linecap="round" marker-end="url(#flowArrow)"/>
+
+  <!-- ====================================================================== -->
+  <!-- PANEL 2 — SCREEN 2: VERIFIED AUDIT & MARATHI AUDIO (x=506..934)        -->
+  <!-- ====================================================================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="506" y="54" width="428" height="522" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Panel 2 Top Bar -->
+  <path d="M 522 54 H 918 A 16 16 0 0 1 934 70 V 90 H 506 V 70 A 16 16 0 0 1 522 54 Z" fill="#0F172A"/>
+  <rect x="520" y="63" width="70" height="18" rx="9" fill="#059669"/>
+  <text x="555" y="75.5" text-anchor="middle" class="sans" font-size="9.5" font-weight="800" fill="#FFFFFF">SCREEN 2</text>
+  <text x="600" y="76.5" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Verified Audit &amp; Marathi Audio</text>
+
+  <!-- Top High-Risk Banner -->
+  <rect x="522" y="100" width="396" height="42" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <rect x="532" y="110" width="88" height="22" rx="6" fill="#DC2626"/>
+  <text x="576" y="124.5" text-anchor="middle" class="sans" font-size="9.5" font-weight="800" fill="#FFFFFF">HIGH RISK • 86</text>
+  <text x="630" y="117" class="sans" font-size="11.5" font-weight="800" fill="#991B1B">High-Risk Billing Traps Found (2)</text>
+  <text x="630" y="133" class="sans" font-size="9.8" font-weight="500" fill="#7F1D1D">Pune Hospital Discharge Bill • Ref #PB-2026-884</text>
+
+  <!-- "Listen in Marathi" Audio Player Bar -->
+  <rect x="522" y="150" width="396" height="44" rx="10" fill="#0F172A"/>
+  <circle cx="546" cy="172" r="13" fill="#059669"/>
+  <polygon points="543,166.5 543,177.5 552,172" fill="#FFFFFF"/>
+  <text x="568" y="168" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">Listen in Marathi • मराठीत ऐका</text>
+  <rect x="568" y="177" width="244" height="5" rx="2.5" fill="#334155"/>
+  <rect x="568" y="177" width="142" height="5" rx="2.5" fill="#10B981"/>
+  <circle cx="710" cy="179.5" r="4.5" fill="#FFFFFF"/>
+  <rect x="824" y="160" width="82" height="24" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <text x="865" y="175.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#A7F3D0">mr-IN 0:38</text>
+
+  <!-- Prominent Green/Red "Deterministically Verified (Code Engine)" Card -->
+  <rect x="522" y="204" width="396" height="140" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.75"/>
+  <path d="M 534 204 H 906 A 12 12 0 0 1 918 216 V 234 H 522 V 216 A 12 12 0 0 1 534 204 Z" fill="#059669"/>
+  <text x="534" y="223" class="sans" font-size="11.2" font-weight="800" fill="#FFFFFF">✓ Deterministically Verified (Code Engine)</text>
+  <rect x="820" y="210" width="88" height="18" rx="9" fill="#064E3B"/>
+  <text x="864" y="222" text-anchor="middle" class="mono" font-size="8.8" font-weight="700" fill="#A7F3D0">INTEGER PAISE</text>
+
+  <!-- Green Calculated vs Red Printed Boxes -->
+  <rect x="534" y="242" width="180" height="52" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.3"/>
+  <text x="546" y="258" class="sans" font-size="9.5" font-weight="700" fill="#047857">VERIFIED ITEMIZED SUM</text>
+  <text x="546" y="281" class="sans" font-size="13.5" font-weight="800" fill="#059669">Calculated: ₹48,200</text>
+
+  <rect x="726" y="242" width="180" height="52" rx="8" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.3"/>
+  <text x="738" y="258" class="sans" font-size="9.5" font-weight="700" fill="#B91C1C">PRINTED GRAND TOTAL</text>
+  <text x="738" y="281" class="sans" font-size="13.5" font-weight="800" fill="#DC2626">Printed: ₹52,700</text>
+
+  <!-- Crimson Overcharge Strip -->
+  <rect x="534" y="302" width="372" height="32" rx="8" fill="#DC2626"/>
+  <text x="720" y="322" text-anchor="middle" class="sans" font-size="11.2" font-weight="800" fill="#FFFFFF">Overcharge: +₹4,500 + Duplicate Consumable</text>
+
+  <!-- Risk Flag Cards with Verbatim Source Quotes -->
+  <text x="522" y="362" class="sans" font-size="10" font-weight="800" fill="#475569" letter-spacing="0.5">RISK FLAGS &amp; VERBATIM SOURCE QUOTES</text>
+
+  <!-- Risk Card 1 -->
+  <rect x="522" y="370" width="396" height="88" rx="10" fill="#FFFFFF" stroke="#FECACA" stroke-width="1.4"/>
+  <rect x="522" y="378" width="4" height="72" rx="2" fill="#DC2626"/>
+  <rect x="536" y="379" width="72" height="18" rx="4" fill="#FEE2E2"/>
+  <text x="572" y="391.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#DC2626">MATH-002</text>
+  <text x="616" y="392" class="sans" font-size="11.2" font-weight="800" fill="#0F172A">Total Mismatch (+₹4,500)</text>
+  <text x="906" y="391.5" text-anchor="end" class="sans" font-size="9.5" font-weight="600" fill="#64748B">Pg 2 • Summary</text>
+  <text x="536" y="412" class="sans" font-size="10.2" font-weight="500" fill="#334155">Verified rows + GST sum to ₹48,200; printed total bills ₹52,700.</text>
+  <rect x="536" y="422" width="368" height="26" rx="5" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="544" y="438.5" class="sans" font-size="9.4" font-style="italic" fill="#475569">"Net Payable Grand Total (Ward + OT): Rs. 52,700.00"</text>
+
+  <!-- Risk Card 2 -->
+  <rect x="522" y="468" width="396" height="88" rx="10" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.4"/>
+  <rect x="522" y="476" width="4" height="72" rx="2" fill="#D97706"/>
+  <rect x="536" y="477" width="72" height="18" rx="4" fill="#FEF3C7"/>
+  <text x="572" y="489.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#B45309">DUP-001</text>
+  <text x="616" y="490" class="sans" font-size="11.2" font-weight="800" fill="#0F172A">Duplicate Consumable Entry</text>
+  <text x="906" y="489.5" text-anchor="end" class="sans" font-size="9.5" font-weight="600" fill="#64748B">Pg 1 • Rows 4, 9</text>
+  <text x="536" y="510" class="sans" font-size="10.2" font-weight="500" fill="#334155">Same OT Sterile Kit [CONS-204] billed twice on 02-Dec-2026.</text>
+  <rect x="536" y="520" width="368" height="26" rx="5" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="544" y="536.5" class="sans" font-size="9.4" font-style="italic" fill="#475569">"OT Sterile Consumable Kit [CONS-204] — Qty 1 — Rs. 1,850"</text>
+
+  <!-- ==================== FLOW CONNECTOR 2 -> 3 ==================== -->
+  <rect x="937" y="284" width="44" height="18" rx="9" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="959" y="296.5" text-anchor="middle" class="sans" font-size="9" font-weight="800" fill="#059669">Act</text>
+  <line x1="938" y1="315" x2="977" y2="315" stroke="#059669" stroke-width="2.5" stroke-linecap="round" marker-end="url(#flowArrow)"/>
+
+  <!-- ====================================================================== -->
+  <!-- PANEL 3 — SCREEN 3: ACTION & GROUNDED Q&A (x=984..1412, y=54..576)     -->
+  <!-- ====================================================================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="984" y="54" width="428" height="522" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+
+  <!-- Panel 3 Top Bar -->
+  <path d="M 1000 54 H 1396 A 16 16 0 0 1 1412 70 V 90 H 984 V 70 A 16 16 0 0 1 1000 54 Z" fill="#0F172A"/>
+  <rect x="998" y="63" width="70" height="18" rx="9" fill="#059669"/>
+  <text x="1033" y="75.5" text-anchor="middle" class="sans" font-size="9.5" font-weight="800" fill="#FFFFFF">SCREEN 3</text>
+  <text x="1078" y="76.5" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Action &amp; Grounded Q&amp;A</text>
+
+  <!-- 1. Interactive Action Checklist -->
+  <rect x="1000" y="100" width="396" height="98" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1014" y="118" class="sans" font-size="10" font-weight="800" fill="#0F172A" letter-spacing="0.4">INTERACTIVE ACTION CHECKLIST</text>
+  <rect x="1330" y="106" width="54" height="16" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="1357" y="117.5" text-anchor="middle" class="sans" font-size="9.2" font-weight="700" fill="#059669">2 / 3 Done</text>
+
+  <!-- Checklist Row 1 -->
+  <rect x="1014" y="127" width="14" height="14" rx="3.5" fill="#059669"/>
+  <path d="M 1017.5 134 L 1020 136.5 L 1025 131.5" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1036" y="138" class="sans" font-size="10.3" font-weight="600" fill="#0F172A">Ask billing desk for itemized ledger reconciliation</text>
+
+  <!-- Checklist Row 2 -->
+  <rect x="1014" y="149" width="14" height="14" rx="3.5" fill="#059669"/>
+  <path d="M 1017.5 156 L 1020 158.5 L 1025 153.5" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1036" y="160" class="sans" font-size="10.3" font-weight="600" fill="#0F172A">Verify removal of duplicate CONS-204 row (Pg 1, Row 9)</text>
+
+  <!-- Checklist Row 3 -->
+  <rect x="1014" y="171" width="14" height="14" rx="3.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="1036" y="182" class="sans" font-size="10.3" font-weight="500" fill="#475569">Download &amp; submit signed Formal Dispute PDF below</text>
+
+  <!-- 2. Formal Dispute Letter Studio -->
+  <rect x="1000" y="208" width="396" height="188" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="1014" y="226" class="sans" font-size="10" font-weight="800" fill="#0F172A" letter-spacing="0.4">FORMAL DISPUTE LETTER STUDIO</text>
+  <rect x="1310" y="213" width="74" height="18" rx="9" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1347" y="225" text-anchor="middle" class="sans" font-size="9.2" font-weight="700" fill="#334155">Editable</text>
+
+  <!-- Editable Subject Input -->
+  <rect x="1012" y="238" width="372" height="28" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1020" y="255.5" class="sans" font-size="10" font-weight="700" fill="#0F172A">Subject: Audit Dispute — Bill #PB-2026-884 (+₹4,500 Delta)</text>
+
+  <!-- Editable Body Box -->
+  <rect x="1012" y="272" width="372" height="74" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1020" y="289" class="sans" font-size="9.8" font-weight="600" fill="#334155">To: Billing Superintendent, Pune Multi-Specialty Hospital</text>
+  <text x="1020" y="306" class="sans" font-size="9.6" font-weight="500" fill="#475569">Please rectify the printed Grand Total from ₹52,700 to the</text>
+  <text x="1020" y="322" class="sans" font-size="9.6" font-weight="500" fill="#475569">verified ₹48,200 sum and drop duplicate CONS-204 (Row 9).</text>
+  <text x="1020" y="338" class="sans" font-size="9.2" font-style="italic" fill="#64748B">Includes itemized integer-paise audit table &amp; page anchors.</text>
+
+  <!-- Download Formal PDF CTA Button -->
+  <rect x="1012" y="354" width="372" height="34" rx="8" fill="#059669"/>
+  <text x="1198" y="375" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">Download Formal PDF</text>
+
+  <!-- 3. Grounded Q&A Panel with Citation Chips -->
+  <rect x="1000" y="406" width="396" height="152" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1014" y="424" class="sans" font-size="10" font-weight="800" fill="#0F172A" letter-spacing="0.4">GROUNDED Q&amp;A (GEMINI 2.5 FLASH)</text>
+  <rect x="1282" y="411" width="102" height="18" rx="9" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="1333" y="423" text-anchor="middle" class="sans" font-size="9" font-weight="700" fill="#059669">Source-Cited</text>
+
+  <!-- Question Bubble -->
+  <rect x="1076" y="434" width="308" height="24" rx="8" fill="#0F172A"/>
+  <text x="1088" y="449.5" class="sans" font-size="9.8" font-weight="600" fill="#FFFFFF">Q: Which exact rows prove the overcharge at desk?</text>
+
+  <!-- Answer Card + Citation Chips -->
+  <rect x="1012" y="464" width="372" height="84" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="1022" y="481" class="sans" font-size="9.8" font-weight="500" fill="#1E293B">Show the Pg 2 Summary total vs itemized sum (+₹4,500)</text>
+  <text x="1022" y="497" class="sans" font-size="9.8" font-weight="500" fill="#1E293B">and duplicate OT Kit [CONS-204] printed on Row 4 &amp; Row 9.</text>
+
+  <!-- Citation Chips -->
+  <rect x="1022" y="508" width="108" height="20" rx="10" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+  <text x="1076" y="521" text-anchor="middle" class="sans" font-size="8.8" font-weight="700" fill="#DC2626">Cite: Pg 2 Total</text>
+
+  <rect x="1136" y="508" width="118" height="20" rx="10" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+  <text x="1195" y="521" text-anchor="middle" class="sans" font-size="8.8" font-weight="700" fill="#B45309">Cite: Pg 1 Row 4, 9</text>
+
+  <rect x="1260" y="508" width="112" height="20" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="1316" y="521" text-anchor="middle" class="mono" font-size="8.6" font-weight="700" fill="#059669">Rule: MATH-002</text>
+
+  <text x="1022" y="541" class="sans" font-size="8.6" font-weight="500" fill="#64748B">Civic informational aid • Locked to verified document facts</text>
+
+  <!-- ==================== FOOTER CAPTION ==================== -->
+  <line x1="28" y1="598" x2="410" y2="598" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="720" y="602" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#0F172A">NagrikLens — Stage 1 Wireframe Sketch (Built Live on Pune Metro, Dec 5, 2026)</text>
+  <line x1="1030" y1="598" x2="1412" y2="598" stroke="#CBD5E1" stroke-width="1"/>
+</svg>

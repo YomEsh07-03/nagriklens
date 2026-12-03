@@ -1,0 +1,50 @@
+# ============================================================================
+# NagrikLens — Git Ignore Rules
+# Stage 1 (Rule 2 Compliance): Documentation & Architecture Only.
+# Pre-configured to guard secrets and build artifacts during the live build
+# aboard the Pune Metro Pink Line on Saturday, 5 December 2026.
+# ============================================================================
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js & Build Outputs
+/.next/
+/out/
+/build/
+/dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# Environment Variables & Secrets (NEVER commit API keys or service accounts)
+.env
+.env.*
+!.env.example
+*service-account*.json
+*.pem
+
+# Testing & Coverage
+/coverage
+
+# Logs & Runtime Diagnostics
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Cloud / Deployment Local State
+/.vercel
+/.gcloud/
+
+# Editor & OS Metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+/.vscode/*
+!/.vscode/extensions.json
+/.idea/
+*.swp
+*.swo
