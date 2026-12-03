@@ -164,3 +164,4 @@ Designed for **2-person parallel execution** aboard the **Pune Metro Pink Line**
 ### Prior Live Shipped Builds (Proving Full-Stack + AI Execution Speed)
 - **CleanCity** ([https://cleancity-sqdwos.freebuff.site](https://cleancity-sqdwos.freebuff.site)) — Civic web application deployed live
 - **ArthaPulse AI** ([https://arthapulse-ai-eight.vercel.app](https://arthapulse-ai-eight.vercel.app) | [https://github.com/YomEsh07-03/arthapulse-ai](https://github.com/YomEsh07-03/arthapulse-ai)) — Deployed AI analytics web app
+- **R.V AI** ([https://rv-ai-pi.vercel.app/](https://rv-ai-pi.vercel.app/) | [https://github.com/YomEsh07-03/rv-ai](https://github.com/YomEsh07-03/rv-ai)) — Geo-spatial computer vision web app for urban road infrastructure monitoring (YOLOv8 defect detection, Hazard Priority Index, and OpenCV privacy processing), built collaboratively by Yomesh Raut and Asisa Singh.
