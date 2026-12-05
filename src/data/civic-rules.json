@@ -1,0 +1,111 @@
+{
+  "playbookId": "nagriklens-india-maharashtra-civic-playbook-v1",
+  "playbookTitle": "NagrikLens Indian & Maharashtra Civic Reference Playbook",
+  "jurisdiction": "India / Maharashtra (Pune Civic Focus)",
+  "isLegalAdvice": false,
+  "disclaimer": "INFORMATIONAL CIVIC REFERENCE PLAYBOOK ONLY: These rules highlight common billing discrepancies, statutory notice benchmarks, and consumer fairness checkpoints for citizen awareness. They do not constitute legal advice or formal legal representation.",
+  "rules": [
+    {
+      "ruleId": "HOSP-NONPAYABLE-01",
+      "category": "HOSPITAL_BILL",
+      "findingType": "NON_PAYABLE_CONSUMABLE",
+      "severity": "MEDIUM",
+      "title": "Separately Billed Routine Hospital Consumables (Gloves / PPE / Hygiene Pack)",
+      "reference": "IRDAI Health Insurance Non-Payable Items List-I & Clinical Establishments Billing Transparency Reference",
+      "guidance": "Routine ward/OT hygiene consumables such as surgical gloves, masks, PPE kits, and sanitizer packs are commonly bundled into room or procedure charges rather than billed twice or separately without itemization.",
+      "keywords": ["gloves", "ppe", "mask", "sanitizer", "hygiene pack", "consumables pack", "cotton", "gauze"]
+    },
+    {
+      "ruleId": "BILL-DUPLICATE-02",
+      "category": "ALL",
+      "findingType": "DUPLICATE_CHARGE",
+      "severity": "HIGH",
+      "title": "Duplicate Line-Item Charge Detected",
+      "reference": "Consumer Protection Act, 2019 — Unfair Billing / Double-Charging Verification Checkpoint",
+      "guidance": "Two or more line items carry the same normalized description and identical rupee amount. Request itemized batch/timestamp proof or immediate deletion of the duplicate row.",
+      "keywords": []
+    },
+    {
+      "ruleId": "BILL-MATH-03",
+      "category": "ALL",
+      "findingType": "TOTAL_MISMATCH",
+      "severity": "CRITICAL",
+      "title": "Invoice Arithmetic / Grand Total Discrepancy",
+      "reference": "Standard Accounting & Consumer Invoice Reconciliation Benchmark (Rs. 1.00 Rounding Tolerance)",
+      "guidance": "The printed Grand Total differs from the verified sum of itemized charges plus printed taxes less discounts by more than Rs. 1.00.",
+      "keywords": []
+    },
+    {
+      "ruleId": "MSEDCL-NOTICE-04",
+      "category": "UTILITY_NOTICE",
+      "findingType": "STATUTORY_DEADLINE",
+      "severity": "CRITICAL",
+      "title": "Utility Disconnection Notice Shorter Than 15 Clear Days",
+      "reference": "Electricity Act, 2003 — Section 56(1) & MERC Supply Code Informational Benchmark (15 Clear Days Written Notice)",
+      "guidance": "Electricity disconnection notices for arrears generally require 15 clear days' written notice before cutting domestic supply. Urgent notices under 15 days warrant immediate written clarification or payment under protest.",
+      "minNoticeDays": 15,
+      "keywords": ["disconnection", "section 56", "supply cutoff", "disconnect"]
+    },
+    {
+      "ruleId": "MSEDCL-SURCHARGE-05",
+      "category": "UTILITY_NOTICE",
+      "findingType": "DISPUTED_SURCHARGE",
+      "severity": "HIGH",
+      "title": "Unitemized Past Arrears or Disputed Delayed Payment Surcharge",
+      "reference": "MERC Consumer Grievance Redressal Regulations & Electricity Act Sec. 56(2) Arrears Ledger Reference",
+      "guidance": "Lump-sum historical arrears or delayed payment surcharges billed without month-wise meter reading breakup should be verified via an official ledger statement from the subdivision office.",
+      "keywords": ["disputed", "lump-sum", "unitemized", "surcharge", "delayed payment", "past arrears"]
+    },
+    {
+      "ruleId": "RENT-DEPOSIT-06",
+      "category": "RENTAL_AGREEMENT",
+      "findingType": "UNFAIR_CLAUSE",
+      "severity": "HIGH",
+      "title": "Residential Security Deposit Exceeds 3 Months' License Fee",
+      "reference": "Model Tenancy Act Benchmark (Max 2 Months Residential) & Pune Leave & License Fairness Reference (2-3 Months Typical)",
+      "guidance": "Demanding more than 3 months' rent/license fee as an interest-free security deposit exposes tenants to heavy capital lock-up and recovery risk at move-out.",
+      "maxRecommendedDepositMonths": 3,
+      "keywords": ["security deposit", "six (6) months", "6 months"]
+    },
+    {
+      "ruleId": "RENT-FORFEITURE-07",
+      "category": "RENTAL_AGREEMENT",
+      "findingType": "UNFAIR_CLAUSE",
+      "severity": "CRITICAL",
+      "title": "Unilateral Security Deposit Forfeiture Clause",
+      "reference": "Indian Contract Act, 1872 — Section 74 (Reasonable Compensation vs. Punitive Forfeiture Reference)",
+      "guidance": "Clauses allowing a landlord/licensor to forfeit 100% of a multi-month security deposit unilaterally without proving actual loss are disproportionately punitive; negotiate a 1-month notice deduction cap instead.",
+      "keywords": ["forfeit", "forfeiture", "unilaterally forfeit", "100% of the security deposit", "non-refundable"]
+    },
+    {
+      "ruleId": "RENT-LOCKIN-08",
+      "category": "RENTAL_AGREEMENT",
+      "findingType": "UNFAIR_CLAUSE",
+      "severity": "HIGH",
+      "title": "Asymmetric / One-Sided Lock-In Period Favoring Licensor",
+      "reference": "Maharashtra Leave & License Contract Reciprocity & Consumer Fairness Benchmark",
+      "guidance": "Lock-in obligations should bind both parties symmetrically. A clause locking the tenant in for 11 months while permitting the landlord early termination on short notice creates unfair eviction risk.",
+      "keywords": ["asymmetric", "lock-in", "licensee is bound", "licensor may terminate at any time"]
+    },
+    {
+      "ruleId": "CIVIC-GRIEVANCE-09",
+      "category": "ALL",
+      "findingType": "MISSING_DISCLOSURE",
+      "severity": "LOW",
+      "title": "Missing Grievance Redressal Officer / Nodal Forum Contact Details",
+      "reference": "Citizen Charter, CGRF (MSEDCL), & Hospital Patient Grievance Cell Disclosure Norms",
+      "guidance": "Formal bills, disconnection notices, and welfare orders should disclose the designated Grievance Officer, CGRF address, or appellate window so citizens know where to escalate.",
+      "keywords": []
+    },
+    {
+      "ruleId": "CIVIC-PENALTY-10",
+      "category": "ALL",
+      "findingType": "UNFAIR_CLAUSE",
+      "severity": "MEDIUM",
+      "title": "Unclear or Excessive Compounding Penalty Interest Clause",
+      "reference": "Consumer Fairness & Transparent Interest Disclosure Reference",
+      "guidance": "Clauses imposing compounding penal interest (e.g., 3-4% per month / 36-48% p.a.) or unquantified discretionary late penalties should be capped at a clear, reasonable simple annual rate.",
+      "keywords": ["compounding", "4% per month", "48% p.a", "penal interest", "sole discretion"]
+    }
+  ]
+}
